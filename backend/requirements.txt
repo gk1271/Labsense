@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+langgraph
+langchain
+langchain-core
+psycopg2-binary
+pgvector
+python-dotenv
